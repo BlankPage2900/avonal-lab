@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+xgboost
+matminer
+google-genai
+python-dotenv
+streamlit>=1.56.0
+setuptools<82
